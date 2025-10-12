@@ -19,6 +19,9 @@
 (function (dbwebb) {
 "use strict";
 
+
+
+
 var ANSWER = null;
 
 console.log("Ready to begin.");
@@ -55,16 +58,22 @@ console.log("Ready to begin.");
  *
  * Write your code below and put the answer into the variable ANSWER.
  */
+let card1 = 4;
+let card2 = 2
+let card3 = 7
+let card4 = 1
+let card5 = 11
+let result = card1 + card2 + card3 + card4 + card5;
+console.log(result);
 
 
 
 
 
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER =result;
 
 // I will now test your answer - change false to true to get a hint.
-dbwebb.assert("1.1", ANSWER, false);
+dbwebb.assert("1.1", ANSWER, true);
 
 /**
  * Exercise 1.2 (1 points)
@@ -82,13 +91,17 @@ dbwebb.assert("1.1", ANSWER, false);
  *
  * Write your code below and put the answer into the variable ANSWER.
  */
+let status
+if (result > 21) {
+     status = "busted";
+} else {
+    status = "safe";
+    
+}
 
+console.log(status);
 
-
-
-
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER = status;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("1.2", ANSWER, false);
@@ -109,12 +122,19 @@ dbwebb.assert("1.2", ANSWER, false);
  * Write your code below and put the answer into the variable ANSWER.
  */
 
+let sumThreeFirst = card1 + card2 + card3;
 
+if (sumThreeFirst < 21) {
+    status = "safe";
+} else if   (sumThreeFirst > 21){
+    status = "busted"; }
 
+    else {
+        status = "black jack";
+    
+}
 
-
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER = status;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("1.3", ANSWER, false);
@@ -142,12 +162,25 @@ dbwebb.assert("1.3", ANSWER, false);
  * Write your code below and put the answer into the variable ANSWER.
  */
 
+let dealer1 = 1;
+let dealer2 = 6;
+let dealer3 = 7;
+
+let dealerplus = dealer1 + dealer2 + dealer3;
+if (dealerplus < 17) {
+    status = "pick";
+    
+} else if (dealerplus <= 17){
+    status = "stop"
+    
+} else if(dealerplus === 21) {
+    status = "busted";
+
+}
 
 
 
-
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER = status;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("1.4", ANSWER, false);
@@ -182,12 +215,32 @@ dbwebb.assert("1.4", ANSWER, false);
  * Write your code below and put the answer into the variable ANSWER.
  */
 
+let myFruit = "plum";
+let message = "";
+
+switch(myFruit){
+    case "banana":
+        message = "The banana is yellow."
+        break;
+    case "apple":
+        message = "The apple is green."
+        break;
+    case "kiwi":
+        message = "The kiwi is green kiwi."
+        break;
+    case "plum":
+        message = "The plum is purple."
+        break;
+    default:
+        message = "unknow fruits."
+}
+
+console.log(message)
 
 
 
 
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER = message;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("2.1", ANSWER, false);
@@ -206,12 +259,32 @@ dbwebb.assert("2.1", ANSWER, false);
  * Write your code below and put the answer into the variable ANSWER.
  */
 
+  myFruit = "pear"; //just have to re used the both variable bcus it declare up.
+  message = "";
+
+
+switch(myFruit){
+    case "banana":
+        message = "The banana is yellow."
+        break;
+    case "apple":
+        message = "The apple is green."
+        break;
+    case "kiwi":
+        message = "The kiwi is green."
+        break;
+    case "plum":
+        message = "The plum is purple."
+        break;
+    default:
+        message = "That is an unknown fruit."
+}
+
+console.log(message)
 
 
 
-
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER = message;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("2.2", ANSWER, false);
@@ -220,8 +293,6 @@ dbwebb.assert("2.2", ANSWER, false);
  * Section 3 . For loops
  *
  */
-
-
 
 /**
  * Exercise 3.1 (1 points)
@@ -232,13 +303,13 @@ dbwebb.assert("2.2", ANSWER, false);
  *
  * Write your code below and put the answer into the variable ANSWER.
  */
+let number = 481; //always declare number as int
+for (let i = 0; i < 10; i++) {
+number += 6;   
 
-
-
-
-
-
-ANSWER = "Replace this text with the variable holding the answer.";
+}
+console.log(number)
+ANSWER = number;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("3.1", ANSWER, false);
@@ -254,11 +325,16 @@ dbwebb.assert("3.1", ANSWER, false);
  */
 
 
+number =551;
+for (let i = 0; i < 10; i++) {
+number -= 8;
+
+}
+console.log(number)
 
 
 
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER = number;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("3.2", ANSWER, false);
@@ -277,12 +353,23 @@ dbwebb.assert("3.2", ANSWER, false);
  * Write your code below and put the answer into the variable ANSWER.
  */
 
+result = "";
+
+for (let i =22; i < 45; i++) {
+    if (i % 2 === 0) {
+        if (result !== "") {
+            result += ",";  // add a comma before the number
+        }
+        result += i;
+        
+    }    
+}
+
+console.log(result)
 
 
 
-
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER = result;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("3.3", ANSWER, false);
@@ -305,12 +392,17 @@ dbwebb.assert("3.3", ANSWER, false);
  * Write your code below and put the answer into the variable ANSWER.
  */
 
+number = 10;
+let steps = 0;
+while (number < 481) {
+    number += 6;
+    steps++
+}
+
+console.log(ANSWER)
 
 
-
-
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER = steps;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("4.1", ANSWER, false);
@@ -325,13 +417,20 @@ dbwebb.assert("4.1", ANSWER, false);
  *
  * Write your code below and put the answer into the variable ANSWER.
  */
+number = 551; //set d value to 551
+steps = 0;
+while (number > 0) { //loops until 0
+    number -= 8;
+    steps++;
+    
+}
+console.log(ANSWER);
+
+ANSWER = steps;
 
 
 
 
-
-
-ANSWER = "Replace this text with the variable holding the answer.";
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("4.2", ANSWER, false);
@@ -346,13 +445,25 @@ dbwebb.assert("4.2", ANSWER, false);
  *
  * Write your code below and put the answer into the variable ANSWER.
  */
+let i = 28;
+result = "";
+while (i <= 63) {
+    if (i % 5 === 0 || i % 7 === 0 ) {
+        if (result !== "") {
+            result += ",";
+            
+        }
+        result += i;
+        
+    }
+    i++;
+    
+}
 
 
+console.log(ANSWER);
 
-
-
-
-ANSWER = "Replace this text with the variable holding the answer.";
+ANSWER = result;
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("4.3", ANSWER, false);
