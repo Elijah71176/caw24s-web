@@ -67,10 +67,14 @@ let result = card1 + card2 + card3 + card4 + card5;
 console.log(result);
 
 
+<<<<<<< HEAD
 
 
 
 ANSWER =result;
+=======
+ANSWER = "";
+>>>>>>> 78933c7bce8e249cfa429e2fa560cde684971c0b
 
 // I will now test your answer - change false to true to get a hint.
 dbwebb.assert("1.1", ANSWER, true);
